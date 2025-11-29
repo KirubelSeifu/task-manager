@@ -49,7 +49,7 @@ def view_tasks(tasks):
     for task in  tasks:
         status = "✓" if task['completed'] else "✗"
         print(f"{task['id']}. [{status}] {task['title']}")
-
+        
 def complete_task(tasks):
     try:
         task_id = int(input("Enter Task ID to mark as completed: "))
