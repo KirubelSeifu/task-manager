@@ -17,3 +17,6 @@ Thumbs.db
 
 # Application data - DON'T commit user tasks!
 tasks.json
+
+# In your task-manager folder:
+git rm --cached tasks.json
